@@ -251,3 +251,5 @@ WildBench 从一百多万条真实用户与聊天机器人的对话日志中筛�
 配合"任务专属清单 + LLM 裁判 + 长度惩罚"的自动评估框架，其 WB-Reward 与 WB-Score 在顶尖模型区间与
  Chatbot Arena 人类 Elo 的 Pearson 相关性分别达到 0.984 与 0.955，是目前与人类偏好对齐最好的通用自动评测框架之一。
 ````
+
+#### [Nemotron-Cascade: Scaling Cascaded Reinforcement Learning for General-Purpose Reasoning Models](https://arxiv.org/pdf/2512.13607v2)
