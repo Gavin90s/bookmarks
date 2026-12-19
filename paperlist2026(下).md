@@ -253,3 +253,13 @@ WildBench 从一百多万条真实用户与聊天机器人的对话日志中筛�
 ````
 
 #### [Nemotron-Cascade: Scaling Cascaded Reinforcement Learning for General-Purpose Reasoning Models](https://arxiv.org/pdf/2512.13607v2)
+
+#### [RubricBench: Aligning Model-Generated Rubrics with Human Standards](https://arxiv.org/pdf/2603.01562)
+````
+RubricBench 的核心发现是：模型“按标准判卷”的能力，明显强于它“自己制定评分标准”的能力。 这篇 ACL 2026 长文把两者拆开测试：面对同一批回答，
+同一个裁判模型，如果把它自己写的评分细则换成专家仅根据用户指令写的细则，它选中人类偏好回答的准确率就能提高 22.1–28.3 个百分点。
+````
+````
+论文将剩余问题归因于开放偏好本身的歧义，以及裁判在逐项检查后的加权、妥协和执行错误。因此它的主张不是 “只要写更多 checklist 就能解决评测”，
+而是：先让评价标准覆盖真正的用户意图和硬约束，再保证裁判按约束裁决；标准质量和执行质量必须分开诊断。
+````
